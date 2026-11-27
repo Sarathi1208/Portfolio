@@ -369,46 +369,6 @@ section{
     font-size:15px;
 }
 
-/* Skill Progress */
-
-.skill-progress{
-    display:flex;
-    flex-direction:column;
-    gap:25px;
-}
-
-.progress-item span{
-    display:block;
-    margin-bottom:10px;
-    font-weight:600;
-}
-
-.progress-bar{
-    width:100%;
-    height:14px;
-    background:#243244;
-    border-radius:50px;
-    overflow:hidden;
-}
-
-.progress{
-    height:100%;
-    background:linear-gradient(90deg,var(--primary),var(--secondary));
-    border-radius:50px;
-    text-align:right;
-    padding-right:12px;
-    color:#fff;
-    font-size:12px;
-    font-weight:600;
-    line-height:14px;
-    animation:growBar 2s ease;
-}
-
-@keyframes growBar{
-    from{
-        width:0;
-    }
-}
 
 /* ===========================
    PROJECTS SECTION
